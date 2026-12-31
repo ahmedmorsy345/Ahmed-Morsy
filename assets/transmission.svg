@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none" stroke="#6a8bce" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <g id="string">
+      <path d="M0 0v21m-2-19h4M-2 5h4M-2 8h4M-2 11h4M-2 14h4M-2 17h4"/>
+      <circle cy="21" r="1.5"/>
+    </g>
+    <g id="half">
+      <path stroke-width="1.5" d="M0 0 7 40 12 95 17 155 19 186 56 428m-35-229L24 310l13 118m-102 0H63M-8 40h16m-20 55h24m-29 60h34m-36 31h38"/>
+      <path d="m-4 24 11 16L-8 54l17 13-19 14L12 95l-13 10 14 11-27 20 31 19-35 18 37 13-42 29 51 28-60 30 71 46-87 56 82 53M0 327l44 48-37 53m-25-244 39 59-51 29 69 48-83 55m-8 41H52m-97-42h90m-83-55h76m-69-46h62m-58-30h54m-50-28h46"/>
+      <path stroke-width="1.5" d="M6 29 61 45 7 40M11 81 69 98 12 95m4 40 64 21-63-1"/>
+      <path d="M6 30 19 41 25 35 32 42l5-4 6 5M11 82l11 13 7-8 9 9 5-6 8 7 5-3M16 136l12 19 8-13 10 13 6-7 9 8 6-4M13 95l14 12 39-9m-49 57 18 15 43-14"/>
+      <use href="#string" x="60" y="45"/>
+      <use href="#string" x="68" y="98"/>
+      <use href="#string" x="79" y="156"/>
+    </g>
+    <g id="tower"><use href="#half"/><use href="#half" transform="scale(-1 1)"/></g>
+    <g id="cables">
+      <path d="M-590 162Q-320 231-60 66Q92 170 410-77M-601 204Q-280 272-68 119Q80 209 410-10M-610 250Q-305 315-79 177Q54 263 405 45"/>
+      <path d="M-500 162Q-213 251 60 66Q185 138 390-48M-493 204Q-207 293 68 119Q210 187 411 1M-484 250Q-195 336 79 177Q220 229 418 72"/>
+      <path d="M-544 110Q-269 199 0 0Q152 107 440-166"/>
+    </g>
+  </defs>
+  <g transform="translate(751 180)" opacity=".7">
+    <use href="#tower"/><use href="#cables"/>
+  </g>
+  <g transform="translate(207 290) scale(.78)" opacity=".68">
+    <use href="#tower"/>
+    <path d="M-480-160 Q-278 52 0 0m-60 66Q-316 89-500-65M-68 119Q-302 120-506 7M-79 177Q-293 167-504 101M60 66 Q-214 116-498-42M68 119Q-244 144-500 28M79 177Q-186 192-490 101"/>
+  </g>
+</svg>
